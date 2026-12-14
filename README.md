@@ -1,8 +1,8 @@
 # Sports Event Calendar
 
-A Flask and SQLite calendar for creating, editing, and filtering sports fixtures. Events share competition, team, stage, and venue records; the list sorts by kickoff time.
+A Flask and SQLite calendar for planning sports fixtures. Filter by sport or status, edit the kickoff time and record both teams’ scores. Validation runs when an event is created or edited.
 
-Backend coding-academy exercise, with its original reflection retained in docs. Built with AI assistance.
+This coding academy project includes the [schema](docs/ERD.md) and [original assignment reflection](docs/AI_Reflection.txt).
 
 ![Sports event list with sport and status filters](docs/images/events.png)
 
@@ -38,4 +38,4 @@ The event queries load related records together with `joinedload`, trading a lar
 
 This local demo lets visitors edit and delete events. Kickoff times display as UTC, and the built-in fixtures use fixed sample dates.
 
-For the schema and assignment background, see the [database design](docs/ERD.md), [Mermaid diagram](docs/erd.mmd), and [reflection](docs/AI_Reflection.txt).
+[Entity relationship diagram](docs/erd.mmd)
